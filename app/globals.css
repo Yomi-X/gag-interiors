@@ -2,17 +2,17 @@
 @import "tailwindcss";
 
 :root {
-  /* Brand colours */
-  --color-forest: #123d32;
-  --color-charcoal: #252525;
-  --color-warm-white: #f4f3ef;
-  --color-white: #ffffff;
-  --color-soft-grey: #e8e8e5;
-  --color-muted-green: #dce8e1;
+  /* GAG Interiors brand colours */
+  --gag-forest: #123d32;
+  --gag-charcoal: #252525;
+  --gag-warm-white: #f4f3ef;
+  --gag-white: #ffffff;
+  --gag-soft-grey: #e8e8e5;
+  --gag-muted-green: #dce8e1;
 
   /* Default page colours */
-  --background: var(--color-warm-white);
-  --foreground: var(--color-charcoal);
+  --background: var(--gag-warm-white);
+  --foreground: var(--gag-charcoal);
 }
 
 @theme inline {
@@ -20,13 +20,13 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
-  /* GAG Interiors brand utilities */
-  --color-forest: var(--color-forest);
-  --color-charcoal: var(--color-charcoal);
-  --color-warm-white: var(--color-warm-white);
-  --color-white: var(--color-white);
-  --color-soft-grey: var(--color-soft-grey);
-  --color-muted-green: var(--color-muted-green);
+  /* GAG Interiors colour utilities */
+  --color-forest: var(--gag-forest);
+  --color-charcoal: var(--gag-charcoal);
+  --color-warm-white: var(--gag-warm-white);
+  --color-white: var(--gag-white);
+  --color-soft-grey: var(--gag-soft-grey);
+  --color-muted-green: var(--gag-muted-green);
 
   /* Typography */
   --font-sans: var(--font-inter);
